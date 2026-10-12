@@ -3985,8 +3985,11 @@ const jv = () => {
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="dark">
   <style>
+    :root {
+      color-scheme: dark;
+    }
     html, body {
       margin: 0;
       padding: 0;
@@ -13550,7 +13553,7 @@ function i3() {
   const A = document.cookie.split("; ").find((e) => e.startsWith("fs_uid="));
   return A ? A.split("=")[1] : null;
 }
-const Hk = "4.0.0";
+const Hk = "4.0.1";
 async function Ko() {
   var r;
   const [s, A, e] = await Promise.all([A3(), xk(), N.shakeService.getUser()]), t = iA.report.tags;
