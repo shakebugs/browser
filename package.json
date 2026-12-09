@@ -6,6 +6,65 @@
 	"main": "./dist/browser.js",
 	"style": "./dist/main.css",
 	"types": "./dist/browser.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/browser.d.ts",
+			"import": "./dist/browser.js"
+		},
+		"./vue": {
+			"types": "./dist/vue.d.ts",
+			"import": "./dist/vue.js"
+		},
+		"./angular": {
+			"types": "./dist/angular.d.ts",
+			"import": "./dist/angular.js"
+		},
+		"./react": {
+			"types": "./dist/react.d.ts",
+			"import": "./dist/react.js"
+		},
+		"./next": {
+			"types": "./dist/next.d.ts",
+			"import": "./dist/next.js"
+		},
+		"./svelte": {
+			"types": "./dist/svelte.d.ts",
+			"import": "./dist/svelte.js"
+		},
+		"./nuxt": {
+			"types": "./dist/nuxt.d.ts",
+			"import": "./dist/nuxt.js"
+		},
+		"./main.css": "./dist/main.css",
+		"./dist/*": "./dist/*",
+		"./package.json": "./package.json"
+	},
+	"typesVersions": {
+		"*": {
+			"vue": ["./dist/vue.d.ts"],
+			"angular": ["./dist/angular.d.ts"],
+			"react": ["./dist/react.d.ts"],
+			"next": ["./dist/next.d.ts"],
+			"svelte": ["./dist/svelte.d.ts"],
+			"nuxt": ["./dist/nuxt.d.ts"]
+		}
+	},
+	"peerDependencies": {
+		"@angular/core": ">=15.0.0",
+		"react": ">=16.8.0",
+		"vue": ">=3.0.0"
+	},
+	"peerDependenciesMeta": {
+		"@angular/core": {
+			"optional": true
+		},
+		"react": {
+			"optional": true
+		},
+		"vue": {
+			"optional": true
+		}
+	},
 	"scripts": {
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
